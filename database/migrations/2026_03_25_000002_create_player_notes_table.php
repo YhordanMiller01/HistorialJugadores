@@ -1,0 +1,32 @@
+<?php
+
+declare(strict_types=1);
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    public function up(): void
+    {
+        Schema::create('player_notes', function (Blueprint $table): void {
+            $table->id();
+            $table->foreignId('player_id')
+                ->constrained('players')
+                ->cascadeOnDelete();
+            $table->foreignId('author_id')
+                ->constrained('users')
+                ->cascadeOnDelete();
+            $table->text('content');
+            $table->timestamps();
+
+            $table->index(['player_id', 'created_at']);
+        });
+    }
+
+    public function down(): void
+    {
+        Schema::dropIfExists('player_notes');
+    }
+};

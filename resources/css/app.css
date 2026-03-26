@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Rappasoft Tables - Light Mode Overrides */
+.laravel-livewire-tables {
+    background-color: #ffffff;
+}
+
+.laravel-livewire-tables table {
+    background-color: #ffffff;
+}
+
+.laravel-livewire-tables thead {
+    background-color: #f9fafb;
+}
+
+.laravel-livewire-tables th {
+    background-color: #f9fafb;
+    color: #4b5563;
+}
+
+.laravel-livewire-tables tbody tr {
+    background-color: #ffffff;
+}
+
+.laravel-livewire-tables tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+.laravel-livewire-tables td {
+    background-color: #ffffff;
+    color: #111827;
+}
+
+.laravel-livewire-tables input,
+.laravel-livewire-tables select {
+    background-color: #ffffff;
+    color: #111827;
+    border-color: #d1d5db;
+}
+
+.laravel-livewire-tables .dropdown-menu,
+.laravel-livewire-tables [x-show] {
+    background-color: #ffffff;
+    color: #111827;
+}
+
+/* Pagination */
+.laravel-livewire-tables nav[role="navigation"] span,
+.laravel-livewire-tables nav[role="navigation"] a {
+    background-color: #ffffff;
+    color: #374151;
+}
+
+.laravel-livewire-tables nav[role="navigation"] span[aria-current="page"] span {
+    background-color: #2563eb;
+    color: #ffffff;
+}
